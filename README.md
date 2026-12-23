@@ -1,24 +1,35 @@
-# RealTime Weather
+<div align="center">
 
-A sleek, modern, mobile-first weather application built with **React**, **Vite**, and **WeatherAPI**.
+<a href="https://abdul-mutallif.github.io/RealTime-Weather/"><img src="./.github/assets/banner-hero.svg" alt="RealTime Weather — Monochrome React 19 & WeatherAPI Dashboard" width="100%" /></a>
 
-![RealTime Weather](https://via.placeholder.com/1200x600?text=RealTime+Weather) <!-- Replace with actual screenshot when uploaded -->
+<br/><br/>
+
+<a href="https://abdul-mutallif.github.io/RealTime-Weather/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-38BDF8?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0B101C" alt="Live Demo" /></a>
+<img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white&labelColor=0B101C" alt="React 19" />
+<img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white&labelColor=0B101C" alt="Vite 8" />
+<img src="https://img.shields.io/badge/License-MIT-22C57E?style=for-the-badge&labelColor=0B101C" alt="MIT License" />
+
+</div>
+
+---
 
 ## ✨ Features
 
-- **Real-Time Data**: Get current weather, 24-hour forecast, and 7-day extended forecast.
-- **Auto-Geolocation**: Automatically detects your city on load.
-- **Pure Monochrome Design**: A stunning minimalist UI with light and dark modes.
-- **Air Conditions**: Detailed stats on Real Feel, Wind Speed & Direction, Cloud Coverage, and Humidity.
-- **Daylight Tracking**: See exactly where the sun is with a dynamic sunrise/sunset progress bar.
-- **Smooth Animations**: Temperatures and stats count up smoothly, and cards float interactively.
-- **Keyboard Shortcuts**: Press `Ctrl+K` to instantly focus the search bar.
+- **Real-Time Data**: Live current weather, 24-hour forecast, and 7-day extended forecast via WeatherAPI.
+- **Auto-Geolocation**: Automatically detects your city on initial load.
+- **Pure Monochrome Design**: Minimalist high-contrast UI supporting seamless light and dark modes.
+- **Air Conditions**: Real Feel temperature, wind speed & direction, cloud coverage, and humidity.
+- **Daylight Tracking**: Dynamic sunrise/sunset solar progress arc.
+- **Smooth Animations**: Animated stat counters and interactive card motion.
+- **Keyboard Shortcuts**: Press `Ctrl+K` to focus search instantly.
+
+---
 
 ## 🚀 Quick Start
 
-1. **Clone the repo**
+1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/RealTime-Weather.git
+   git clone https://github.com/Abdul-Mutallif/RealTime-Weather.git
    cd RealTime-Weather
    ```
 
@@ -27,24 +38,27 @@ A sleek, modern, mobile-first weather application built with **React**, **Vite**
    npm install
    ```
 
-3. **Add your API Key**
-   Create a `.env` file in the root directory and add your WeatherAPI key:
+3. **Add your WeatherAPI key**
+   Create a `.env` file in the project root:
    ```env
    VITE_WEATHER_API_KEY=your_api_key_here
    ```
 
-4. **Run the development server**
+4. **Run locally**
    ```bash
    npm run dev
    ```
 
+---
+
 ## 🛠️ Built With
 
-- [React](https://reactjs.org/) (JavaScript)
-- [Vite](https://vitejs.dev/) - Next Generation Frontend Tooling
-- [WeatherAPI](https://www.weatherapi.com/) - Weather Data Provider
-- FontAwesome & Google Fonts
+- **React 19** & **Vite 8**
+- **WeatherAPI** (Live & Forecast Data)
+- **Oxlint** & **GitHub Pages** (`npm run deploy`)
+
+---
 
 ## 📝 License
 
-This project is open source and available under the [MIT License](LICENSE).
+Open source under the [MIT License](LICENSE) · Built by [Abdul Mutallif](https://github.com/Abdul-Mutallif).
